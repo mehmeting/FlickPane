@@ -2,4 +2,4 @@ FlickPane automatically sends screenshots from an Android device to a web browse
 <img width="1308" height="768" alt="1 (2)" src="https://github.com/user-attachments/assets/345eecc4-201b-4dcc-9e96-20101a2c804d" />
 <img width="1344" height="756" alt="2" src="https://github.com/user-attachments/assets/9b94e2a5-0477-4358-bdb3-7e92bc342294" />
 <img width="1344" height="756" alt="3" src="https://github.com/user-attachments/assets/9e67e6e3-de09-460d-afb0-d6c5e070bd63" />
-
+If you encounter a Play Protect warning, you can temporarily turn off Play Protect scanning in the Play Store and try again.
