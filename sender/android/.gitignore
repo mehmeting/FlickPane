@@ -12,3 +12,5 @@ captures/
 *.keystore
 keystore.properties
 signing/
+*.apk
+*.aab
