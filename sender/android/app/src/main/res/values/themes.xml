@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.FlickPane" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/flick_cobalt</item>
+        <item name="colorOnPrimary">@color/flick_white</item>
+        <item name="colorPrimaryContainer">@color/flick_cobalt_tint</item>
+        <item name="colorOnPrimaryContainer">@color/flick_ink</item>
+        <item name="colorSecondary">@color/flick_tangerine</item>
+        <item name="colorOnSecondary">@color/flick_on_tangerine</item>
+        <item name="colorSecondaryContainer">@color/flick_amber_tint</item>
+        <item name="colorOnSecondaryContainer">@color/flick_ink</item>
+        <item name="colorSurface">@color/flick_paper_card</item>
+        <item name="colorOnSurface">@color/flick_ink</item>
+        <item name="colorSurfaceVariant">@color/flick_paper</item>
+        <item name="colorOnSurfaceVariant">@color/flick_muted</item>
+        <item name="colorOutline">@color/flick_line</item>
+        <item name="android:colorBackground">@color/flick_paper</item>
+        <item name="android:windowBackground">@color/flick_paper</item>
+        <item name="android:statusBarColor">@color/flick_paper</item>
+        <item name="android:navigationBarColor">@color/flick_paper</item>
+        <item name="android:windowLightStatusBar">@bool/flick_light_bars</item>
+        <item name="android:textColorPrimary">@color/flick_ink</item>
+        <item name="android:textColorSecondary">@color/flick_muted</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="Widget.FlickPane.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">10dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="iconPadding">8dp</item>
+    </style>
+
+    <style name="Widget.FlickPane.Button.Tonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="cornerRadius">10dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:minHeight">46dp</item>
+    </style>
+
+    <style name="Widget.FlickPane.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">10dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:minHeight">46dp</item>
+    </style>
+
+    <style name="Widget.FlickPane.RoomInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/flick_paper_card</item>
+        <item name="boxStrokeColor">@color/flick_paper_card</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="hintTextColor">@color/flick_muted</item>
+        <item name="errorTextColor">@color/flick_on_cobalt_error</item>
+        <item name="errorIconTint">@color/flick_on_cobalt_error</item>
+        <item name="boxCornerRadiusTopStart">10dp</item>
+        <item name="boxCornerRadiusTopEnd">10dp</item>
+        <item name="boxCornerRadiusBottomStart">10dp</item>
+        <item name="boxCornerRadiusBottomEnd">10dp</item>
+    </style>
+
+</resources>

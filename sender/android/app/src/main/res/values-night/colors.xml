@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="flick_paper">#0D1820</color>
+    <color name="flick_paper_card">#15242D</color>
+    <color name="flick_ink">#F1F0E7</color>
+    <color name="flick_ink_soft">#C4CFCA</color>
+    <color name="flick_muted">#93A3A0</color>
+    <color name="flick_line">#31434C</color>
+    <color name="flick_cobalt">#2447E8</color>
+    <color name="flick_cobalt_tint">#23304F</color>
+    <color name="flick_tangerine">#FF7A4D</color>
+    <color name="flick_live">#4BD39B</color>
+    <color name="flick_amber">#FFC266</color>
+    <color name="flick_amber_tint">#3A2C12</color>
+    <color name="flick_danger_button">#B3261E</color>
+    <color name="flick_white">#FFFFFF</color>
+    <color name="flick_white_24">#3DFFFFFF</color>
+    <color name="flick_on_cobalt_muted">#D7DEFC</color>
+    <color name="flick_on_cobalt_error">#FFE1D6</color>
+    <color name="flick_on_tangerine">#13222B</color>
+    <color name="flick_on_live">#062018</color>
+    <color name="flick_transparent">#00000000</color>
+</resources>

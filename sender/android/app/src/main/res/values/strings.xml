@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FlickPane</string>
+
+    <!-- Service notification -->
+    <string name="notification_channel_name">Bubble status</string>
+    <string name="notification_channel_description">Ongoing notice that the FlickPane floating bubble and screen capture are active.</string>
+    <string name="notification_title">FlickPane is ready</string>
+    <string name="notification_text">Tap the bubble to send a screenshot to %1$s</string>
+    <string name="notification_stop">Stop</string>
+
+    <!-- Header and intro -->
+    <string name="brand_subtitle">Screenshot sender</string>
+    <string name="version_chip">v1.3.1</string>
+    <string name="headline">Tap the bubble.\nThe shot lands on your PC.</string>
+    <string name="intro">FlickPane floats a bubble over your apps. Approve screen capture once when you start, then tap the bubble to upload a screenshot to a public Catbox link and signal the browser room shown on your PC.</string>
+
+    <!-- Room card -->
+    <string name="room_card_label">Receiver room</string>
+    <string name="room_chip_none">No room yet</string>
+    <string name="room_chip_saved">Room saved</string>
+    <string name="room_input_hint">6-digit code</string>
+    <string name="room_helper">Type the 6-digit code shown on the PC’s Dispatch pass, for example 482913. Pasting the code or its ntfy.sh link also works. A 6-digit code can be guessed, so press New room on the PC if you ever see a file you do not recognize.</string>
+    <string name="room_error_format">That is not a valid room. Enter the 6-digit room code shown on the PC, or paste its ntfy.sh link.</string>
+    <string name="paste_code">Paste code</string>
+    <string name="save_room">Save room</string>
+    <string name="room_none_title">No room saved yet</string>
+    <string name="room_none_detail">Copy the room code from the receiver on your PC, paste it above, then tap Save room.</string>
+    <string name="room_saved_title">Sending to %1$s</string>
+    <string name="room_saved_detail">This room is stored on the phone. Rotate it here whenever you click New room on the PC.</string>
+    <string name="room_running_detail">Bubble is live for %1$s. Saving a new code switches rooms immediately.</string>
+    <string name="toast_room_saved">Room saved. The phone will signal %1$s.</string>
+    <string name="toast_clipboard_empty">Clipboard is empty. Copy the room code on the PC first.</string>
+    <string name="toast_clipboard_invalid">Clipboard does not contain a 6-digit room code.</string>
+    <string name="toast_pasted">Code pasted. Tap Save room to check it.</string>
+    <string name="toast_finish_checklist">Finish the required items in the checklist first.</string>
+    <string name="toast_notifications_off">Notifications are off. FlickPane still runs, and its ongoing notice and Stop button stay hidden.</string>
+
+    <!-- Service card -->
+    <string name="service_title_stopped">Bubble is off</string>
+    <string name="service_title_starting">Starting the bubble</string>
+    <string name="service_title_running">Bubble is live</string>
+    <string name="service_badge_stopped">Stopped</string>
+    <string name="service_badge_live">Live</string>
+    <string name="service_badge_starting">Starting</string>
+    <string name="service_body_stopped">Save a room, complete the checklist, then start FlickPane. Android asks you to approve screen capture; the orange bubble appears when you allow it.</string>
+    <string name="service_body_starting">FlickPane is starting the bubble and screen capture service. The bubble should appear in a moment.</string>
+    <string name="service_body_running">Switch to any app and tap the bubble. The bubble hides for the capture, comes straight back, and reports Sent to PC when the browser room is signaled. Drag the bubble to the bottom of the screen and drop it to remove it.</string>
+    <string name="start_service">Start FlickPane</string>
+    <string name="stop_service">Stop FlickPane</string>
+    <string name="toast_overlay_missing">Display over other apps permission is missing. Allow it and try again.</string>
+
+    <!-- Permission checklist -->
+    <string name="checklist_title">Before you start</string>
+    <string name="checklist_subtitle">This list updates by itself when you come back from Android Settings. Screen capture is approved when you tap Start FlickPane.</string>
+    <string name="perm_status_ready">Ready</string>
+    <string name="perm_status_needed">Needs attention</string>
+    <string name="perm_status_not_required">Not required</string>
+    <string name="perm_indicator_attention">!</string>
+
+    <string name="perm_overlay_title">Display over other apps</string>
+    <string name="perm_overlay_desc">Lets the orange bubble float above every app. Without it, no bubble can appear.</string>
+    <string name="perm_overlay_action">Allow</string>
+    <string name="perm_screen_capture_title">Screen capture</string>
+    <string name="perm_screen_capture_desc">Android shows a screen capture consent prompt when you tap Start FlickPane. Approval lasts until you stop FlickPane, and no accessibility permission is used.</string>
+    <string name="perm_screen_capture_status">Asked at start</string>
+    <string name="perm_battery_title">Unrestricted battery</string>
+    <string name="perm_battery_desc">Stops Android and phone makers from freezing the bubble when the screen is off or another app is open.</string>
+    <string name="perm_battery_action">Open</string>
+    <string name="perm_notifications_title">Notifications</string>
+    <string name="perm_notifications_desc">Shows the ongoing bubble notice on Android 13 and newer. Recommended for keeping the service alive.</string>
+    <string name="perm_notifications_action">Grant</string>
+
+    <!-- Keep-alive guidance -->
+    <string name="keepalive_title">Keep the bubble alive</string>
+    <string name="keepalive_intro">Android and phone makers often stop background services to save battery. Do these steps once if the bubble disappears after a while.</string>
+    <string name="keepalive_xiaomi_title">Xiaomi, Redmi, POCO (HyperOS / MIUI)</string>
+    <string name="keepalive_xiaomi_body">Settings → Apps → Manage apps → FlickPane: turn on Autostart and set Battery saver to No restrictions. Open Recents, long-press FlickPane, and tap the padlock. If a cleaner or security app is installed, exclude FlickPane from its cleanup.</string>
+    <string name="keepalive_samsung_title">Samsung (One UI)</string>
+    <string name="keepalive_samsung_body">Settings → Battery → Background usage limits: make sure FlickPane is not under Sleeping apps or Deep sleeping apps; add it to Never auto sleeping apps if that list is offered. Then open Settings → Apps → FlickPane → Battery and choose Unrestricted. In Recents, tap the FlickPane icon and choose Keep open.</string>
+    <string name="keepalive_oppo_title">Oppo, OnePlus, Realme (ColorOS / OxygenOS / Realme UI)</string>
+    <string name="keepalive_oppo_body">Settings → Battery → More settings (or Battery optimization): set FlickPane to Don’t optimize and allow background activity. On ColorOS, also allow Auto launch for FlickPane in App management. In Recents, open the menu and lock FlickPane.</string>
+    <string name="keepalive_button">Open FlickPane app settings</string>
+    <string name="keepalive_note">Menu names differ slightly between Android versions. The battery optimization exemption is the one step that matters on every phone. If Android stops screen capture when you lock the phone or tap the screen-sharing chip, open FlickPane and tap Start FlickPane again to approve it.</string>
+
+    <!-- Appearance -->
+    <string name="theme_switch_to_dark">Dark</string>
+    <string name="theme_switch_to_light">Light</string>
+    <string name="theme_switch_to_dark_desc">Switch to dark mode</string>
+    <string name="theme_switch_to_light_desc">Switch to light mode</string>
+
+    <!-- Footer -->
+    <string name="footer_privacy">No accounts and no FlickPane server. Each screenshot becomes a public Catbox link that stays online until the file is removed, and the link travels through a public ntfy.sh room. Room codes are six digits and can be guessed, so treat them as disposable. Don’t send sensitive screenshots.</string>
+    <string name="footer_version">FlickPane Sender 1.3.1 · contract v1.2</string>
+
+    <!-- Service toasts -->
+    <string name="toast_sent">Sent to PC</string>
+    <string name="toast_uploaded_clipboard">Uploaded, but the PC signal failed. Link copied; paste it on the PC.</string>
+    <string name="toast_no_room">No room saved. Open FlickPane and save a room code.</string>
+    <string name="toast_projection_denied">Screen capture was not approved. FlickPane needs it to take screenshots.</string>
+    <string name="toast_projection_failed">Screen capture could not start. Tap Start FlickPane and approve the prompt.</string>
+    <string name="toast_projection_stopped">Screen capture stopped. Tap Start FlickPane to approve it again.</string>
+    <string name="toast_projection_missing">Screen capture is not active. Open FlickPane and tap Start FlickPane.</string>
+    <string name="toast_capture_timeout">Screenshot timed out. Tap the bubble to try again.</string>
+    <string name="toast_capture_generic">Screenshot failed. Tap the bubble to try again.</string>
+    <string name="toast_start_failed">Android would not start the bubble service. Try again from this screen.</string>
+    <string name="toast_settings_unavailable">Android Settings could not be opened on this phone.</string>
+    <string name="toast_bubble_removed">Bubble removed. Start FlickPane in the app to bring it back.</string>
+    <string name="bubble_dismiss_hint">Drop here to remove bubble</string>
+    <string name="bubble_content_description">Send screenshot. Drag to the bottom edge to remove.</string>
+</resources>
