@@ -3,5 +3,5 @@ FlickPane automatically sends screenshots from an Android device to a web browse
 <img width="1344" height="756" alt="2" src="https://github.com/user-attachments/assets/9b94e2a5-0477-4358-bdb3-7e92bc342294" />
 <img width="1344" height="756" alt="3" src="https://github.com/user-attachments/assets/9e67e6e3-de09-460d-afb0-d6c5e070bd63" />
 If you encounter a Play Protect warning, you can temporarily turn off Play Protect scanning in the Play Store and try again.
-Download latest apk here
-[[https://img.shields.io/badge/Download-APK-FF6A3D?style=for-the-badge&logo=android&logoColor=white]](https://github.com/mehmeting/FlickPane/releases/latest)
+Download v1.3.1 apk here
+[[https://img.shields.io/badge/Download_APK-v1.3.1-FF6A3D?style=for-the-badge&logo=android&logoColor=white]](https://github.com/mehmeting/FlickPane/releases/download/v1.3.1/FlickPane-1.3.1-release.apk)
